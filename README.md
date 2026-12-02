@@ -82,7 +82,7 @@ It allows an object to access its own attributes and methods.
         print("I am a UFC fighter!")
 ```
 
-## 3. Types of Inheritance
+## Types of Inheritance
 Briefly introduce these five types:
 1. Single Inheritance
 2. Multiple Inheritance
