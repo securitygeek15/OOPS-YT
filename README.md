@@ -5,6 +5,7 @@
 
 **Object-oriented programming (OOP)** is a programming paradigm that organizes software around objects containing data (attributes) and behavior (methods).
 
+you can find the example for all of this in `example.py`. 
 ## What Is Special About OOPS? 
 1. Makes Your Code More Usable. 
 2. Easier to work with larger programs.

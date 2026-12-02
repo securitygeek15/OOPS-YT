@@ -12,7 +12,7 @@ class Fight:
             self.fighter1.add_win()
             self.fighter2.add_loss()
             print(f"{self.fighter1.name} wins the fight!")
-        elif winner == self.fighter2:
+        elif winner is self.fighter2:
             self.fighter2.add_win()
             self.fighter1.add_loss()
             print(f"{self.fighter2.name} wins the fight!")
