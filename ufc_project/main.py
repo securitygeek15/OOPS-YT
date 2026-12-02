@@ -3,7 +3,7 @@ from fight import Fight
 
 
 if __name__ == "__main__":
-    champion1 = Champion("Jon Jones", 34, 205, "USA", "Light Heavyweight", "UFC Light Heavyweight Champion")
+    champion1 = Champion("Jon Jones", 34, 205, "USA", "Heavyweight", "UFC Heavyweight Champion")
     rookie1 = Rookie("New Fighter", 22, 155, "USA", "Lightweight", "Beginner")
     fight1 = Fight(champion1, rookie1)
     fight1.start_fight()

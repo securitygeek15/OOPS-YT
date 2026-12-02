@@ -6,8 +6,8 @@ class Fighter(ABC):
         self.weight = weight
         self.nationality = nationality
         self.division = division
-        self.__wins = 0
-        self.__losses = 0
+        self.__wins = 0 # encapsulation
+        self.__losses = 0 # encapsulation
         
 
     def introduce(self):
