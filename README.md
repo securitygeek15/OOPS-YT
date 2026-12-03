@@ -6,6 +6,13 @@
 **Object-oriented programming (OOP)** is a programming paradigm that organizes software around objects containing data (attributes) and behavior (methods).
 
 you can find the example for all of this in `example.py`. 
+
+## VIDEO
+
+[![OOP Tutorial](https://img.youtube.com/vi/k4z8P8MCKgw/0.jpg)](https://www.youtube.com/watch?v=k4z8P8MCKgw)
+
+
+
 ## What Is Special About OOPS? 
 1. Makes Your Code More Usable. 
 2. Easier to work with larger programs.
@@ -29,7 +36,7 @@ In Short, Objects Are The Instances of Class.
 
 **using previous example** - our vocals, beat , mix mastering are the objects.
 
-## What is Encapsulaton?
+## What is Encapsulation?
 **encapsulation** is about keeping some information(data) safe and only accessible in some specific ways. 
 
 **Example** - You go to bank to take some loan. if your cibil score or credit score is not good you wouldn't be allowed to take loan from the bank but if your cibil score is good your then allowed to take loan.
